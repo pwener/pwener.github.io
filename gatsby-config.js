@@ -1,9 +1,9 @@
 module.exports = {
   siteMetadata: {
-    title: `Blog do Wener`,
+    title: `Wener's Blog`,
     author: {
       name: `Phelipe Wener`,
-      summary: `Filosofando ou divagando sobre desenvolvimento de software.`,
+      summary: `Philosophizing and rambling about software development.`,
     },
     description: `A starter blog demonstrating what Gatsby can do.`,
     siteUrl: `https://pwener.github.io`,
@@ -94,7 +94,7 @@ module.exports = {
               }
             `,
             output: "/rss.xml",
-            title: "Blog do Wener",
+            title: "Wener's Blog",
           },
         ],
       },

@@ -4,9 +4,48 @@ h1 {
   font-size: var(--fontSize-6);
 }
 
-h2 {
+.page-wrapper h1,
+.page-wrapper h2,
+.page-wrapper h6 {
+  margin-top: var(--spacing-1);
+  margin-bottom: 0;
+  line-height: var(--lineHeight-tight);
+}
+
+.page-wrapper .section-title {
+  margin-top: var(--spacing-4);
   margin-bottom: var(--spacing-1);
-  margin-top: var(--spacing-6);
+}
+
+.page-wrapper .subsection-title {
+  margin-top: var(--spacing-3);
+  margin-bottom: 0;
+}
+
+.page-wrapper .bio-avatar {
+  margin-right: 0;
+  margin-bottom: var(--spacing-2);
+}
+
+.page-wrapper .name,
+.page-wrapper .occupation,
+.page-wrapper .role {
+  margin-top: 0;
+  margin-bottom: 0;
+}
+
+.page-wrapper .cv-content {
+  line-height: 1.25;
+}
+
+.skill-row {
+  margin-top: var(--spacing-1);
+  line-height: 1.1;
+}
+
+.skill-row svg {
+  display: block;
+  height: 8px;
 }
 
 .page-wrapper {

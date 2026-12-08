@@ -22,35 +22,34 @@ const AboutPage = () => {
             quality={100}
             alt="Profile picture"
           />
-          <h2 className="about-header">Sobre mim</h2>
+          <h2 className="about-header">About me</h2>
           <div className="about-content">
             <p>
-              Aberto para aprender coisas novas. Constantemente estou explorando
-              o conhecimento externo a minha área de formação. Adoro conversas
-              sobre ciência, ficção, filosofia e artes, principalmente se for
-              pra criar teorias malucas de filmes e séries. Admiro a música em
-              suas várias formas, gosto de viajar, praticar esportes e me
-              arrisco em alguns jogos eletrônicos.
+              Open to learning new things. I am constantly exploring knowledge
+              outside my field of study. I love conversations about science,
+              fiction, philosophy, and the arts, especially when they turn into
+              wild theories about movies and series. I admire music in its many
+              forms, I like to travel and play sports, and I try my hand at a
+              few video games.
             </p>
             <p>
-              Profissionalmente, tudo começou quando tinha por volta dos meus 15
-              anos. Passava horas criando o visual de um ou outro blog. Essa
-              vontade, junto ao fascínio do impacto das redes sociais, que ainda
-              ganhavam força, me fizeram naquela época entrar em um curso
-              técnico de HTML/CSS. Não demorei a perceber que havia muito a se
-              criar, o mundo estava em um grande processo de informatização e eu
-              estava ansioso para colaborar com isso. Aquele curso técnico tinha
-              me mostrado a ponta do iceberg, havia muito a aprender! Decidi
-              então fazer um outro curso técnico de Java, que me ajudou a
-              encarar muitas dificuldades futuras, foi a maior motivação para
-              cursar Engenharia de Software.
+              Professionally, it all started when I was around 15. I spent hours
+              designing the look of one blog or another. That drive, together
+              with my fascination with the impact of social networks, which were
+              still gaining momentum, led me at the time to take a technical
+              course in HTML/CSS. It did not take long to realize there was so
+              much to create: the world was going through a major process of
+              computerization, and I was eager to be part of it. That technical
+              course had shown me the tip of the iceberg; there was so much to
+              learn. I then decided to take another technical course, this time
+              in Java, which helped me face many later challenges and was my
+              biggest motivation to study Software Engineering.
             </p>
             <p>
-              Na universidade, me tornei interessado por vários tópicos da
-              Engenharia de Software, se tornou um fascínio descobrir as formas
-              prover qualidade ao software e seu processo de criação,
-              basicamente esse é o tema chave o qual pretendo discursar nesse
-              blog.
+              At university, I became interested in several topics in Software
+              Engineering. Discovering ways to bring quality to software and to
+              the process of creating it became a fascination. That is basically
+              the key theme I intend to write about on this blog.
             </p>
           </div>
         </div>

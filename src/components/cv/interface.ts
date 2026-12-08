@@ -10,6 +10,7 @@ type Contact = {
   number: string
   address: string
   github: string
+  linkedin: string
 }
 
 type Education = {
@@ -34,11 +35,11 @@ interface CurriculumProps {
 
 interface LeftProps {
   experiences: Array<Experience>
-  contact: Contact
   headers: Array<string>
 }
 
 interface RightProps {
+  contact: Contact
   education: Array<Education>
   skills: Array<Skills>
   headers: Array<string>

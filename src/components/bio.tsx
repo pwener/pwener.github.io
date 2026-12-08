@@ -39,7 +39,7 @@ const Bio = () => {
         <p>
           {author?.summary}
           <br />
-          Escrito por <strong>{author.name}</strong>
+          Written by <strong>{author.name}</strong>
         </p>
       )}
     </div>

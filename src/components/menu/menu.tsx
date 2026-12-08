@@ -11,13 +11,13 @@ const BurguerMenu = () => {
   return (
     <Menu>
       <a className="menu-item" href="/">
-        <MdHome /> Página Inicial
+        <MdHome /> Home
       </a>
       <a className="menu-item" href="/about">
-        <MdPermIdentity /> Sobre mim
+        <MdPermIdentity /> About me
       </a>
       <a className="menu-item" href="/cv">
-        <MdFolderSpecial /> Currículo [pt-BR]
+        <MdFolderSpecial /> Resume [pt-BR]
       </a>
       <a className="menu-item" href="/resume">
         <MdFolderSpecial /> Resume [en-US]

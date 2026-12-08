@@ -1,6 +1,7 @@
 import { FaEnvelope } from "@react-icons/all-files/fa/FaEnvelope"
 import { FaGithub } from "@react-icons/all-files/fa/FaGithub"
 import { FaHome } from "@react-icons/all-files/fa/FaHome"
+import { FaLinkedin } from "@react-icons/all-files/fa/FaLinkedin"
 import { FaPhone } from "@react-icons/all-files/fa/FaPhone"
 import React from "react"
 
@@ -9,9 +10,10 @@ interface ContactProps {
   number: string
   address: string
   github: string
+  linkedin: string
 }
 
-const Contact = ({ email, number, address, github }: ContactProps) => {
+const Contact = ({ email, number, address, github, linkedin }: ContactProps) => {
   return (
     <div>
       <div>
@@ -29,6 +31,11 @@ const Contact = ({ email, number, address, github }: ContactProps) => {
         </a>
         &nbsp;
         <FaGithub />
+      </div>
+      <div>
+        <a href={linkedin}>{linkedin}</a>
+        &nbsp;
+        <FaLinkedin />
       </div>
     </div>
   )
