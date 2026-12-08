@@ -20,7 +20,7 @@ interface StarProps {
 
 const Star = ({ screenSize }: StarProps) => {
   const seed = random(1, 3)
-  const size = seed / 10
+  const size = seed / 8
   const colourIndex = seed % STARS_PALETTE.length
   const duration = random(5, 15) / 10
   const positionLeft = Math.random() * screenSize

@@ -2,6 +2,7 @@ import "./styles.css"
 
 import * as React from "react"
 
+import Comet from "./comet"
 import Star from "./star"
 
 const IndexHeader = () => {
@@ -27,6 +28,7 @@ const IndexHeader = () => {
         {Array.from(Array(starsQuantity)).map((_, i) => (
           <Star key={i} screenSize={screenSize} />
         ))}
+        <Comet />
       </div>
     </div>
   )
