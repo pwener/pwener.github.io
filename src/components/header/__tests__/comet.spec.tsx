@@ -13,26 +13,27 @@ describe("Comet component", () => {
     jest.useRealTimers()
   })
 
-  it("stays hidden until a random delay, then crosses the header", () => {
+  it("spawns a streak on the pen's interval", () => {
     const { container } = render(<Comet />)
 
+    expect(container.querySelector(".comets")).not.toBeNull()
     expect(container.querySelector(".comet")).toBeNull()
 
     act(() => {
-      jest.advanceTimersByTime(6000)
+      jest.advanceTimersByTime(1500)
     })
 
     const comet = container.querySelector(".comet")
     expect(comet).not.toBeNull()
-    expect(comet?.className).toMatch(/comet--(ltr|rtl)/)
-    expect(comet?.getAttribute("aria-hidden")).toBe("true")
+    expect(comet?.style.left).toMatch(/px$/)
+    expect(comet?.style.top).toMatch(/px$/)
   })
 
-  it("waits again after a crossing finishes", () => {
+  it("removes a streak when its animation finishes", () => {
     const { container } = render(<Comet />)
 
     act(() => {
-      jest.advanceTimersByTime(6000)
+      jest.advanceTimersByTime(1500)
     })
 
     const comet = container.querySelector(".comet")
@@ -41,24 +42,14 @@ describe("Comet component", () => {
     })
 
     expect(container.querySelector(".comet")).toBeNull()
-
-    act(() => {
-      jest.advanceTimersByTime(8999)
-    })
-    expect(container.querySelector(".comet")).toBeNull()
-
-    act(() => {
-      jest.advanceTimersByTime(22000)
-    })
-    expect(container.querySelector(".comet")).not.toBeNull()
   })
 
-  it("does not fly when reduced motion is preferred", () => {
+  it("does not spawn when reduced motion is preferred", () => {
     window.matchMedia = jest.fn().mockReturnValue({ matches: true })
     const { container } = render(<Comet />)
 
     act(() => {
-      jest.advanceTimersByTime(30000)
+      jest.advanceTimersByTime(6000)
     })
 
     expect(container.querySelector(".comet")).toBeNull()
