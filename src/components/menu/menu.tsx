@@ -9,7 +9,7 @@ import { slide as Menu } from "react-burger-menu"
 
 const BurguerMenu = () => {
   return (
-    <Menu>
+    <Menu right>
       <a className="menu-item" href="/">
         <MdHome /> Home
       </a>
