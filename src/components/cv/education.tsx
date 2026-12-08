@@ -1,10 +1,8 @@
 import React from "react"
 
-interface EducationProps {
-  education: Array<Education>
-}
+import type { Education as EducationItem } from "./interface"
 
-const Education = ({ education }: EducationProps) => {
+const Education = ({ education }: { education: Array<EducationItem> }) => {
   return (
     <>
       {education.map(({ name, description }) => (

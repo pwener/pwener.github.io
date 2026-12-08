@@ -1,9 +1,10 @@
+import React from "react"
+
 import { FaEnvelope } from "@react-icons/all-files/fa/FaEnvelope"
 import { FaGithub } from "@react-icons/all-files/fa/FaGithub"
 import { FaHome } from "@react-icons/all-files/fa/FaHome"
 import { FaLinkedin } from "@react-icons/all-files/fa/FaLinkedin"
 import { FaPhone } from "@react-icons/all-files/fa/FaPhone"
-import React from "react"
 
 interface ContactProps {
   email: string

@@ -1,11 +1,9 @@
-import { Line } from "rc-progress"
 import React from "react"
 
-interface SkillProps {
-  skills: Array<Skills>
-}
+import type { Skills as SkillsItem } from "./interface"
+import { Line } from "rc-progress"
 
-const Skills = ({ skills }: SkillProps) => {
+const Skills = ({ skills }: { skills: Array<SkillsItem> }) => {
   return (
     <>
       {skills

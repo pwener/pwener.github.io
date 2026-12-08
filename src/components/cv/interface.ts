@@ -1,11 +1,11 @@
-type Experience = {
+export type Experience = {
   title: string
   role: string
   date: string
   description: string
 }
 
-type Contact = {
+export type Contact = {
   email: string
   number: string
   address: string
@@ -13,17 +13,17 @@ type Contact = {
   linkedin: string
 }
 
-type Education = {
+export type Education = {
   name: string
   description: string
 }
 
-type Skills = {
+export type Skills = {
   name: string
   percent: number
 }
 
-interface CurriculumProps {
+export interface CurriculumProps {
   headers: Array<string>
   name: string
   role: string
@@ -33,12 +33,12 @@ interface CurriculumProps {
   skills: Array<Skills>
 }
 
-interface LeftProps {
+export interface LeftProps {
   experiences: Array<Experience>
   headers: Array<string>
 }
 
-interface RightProps {
+export interface RightProps {
   contact: Contact
   education: Array<Education>
   skills: Array<Skills>

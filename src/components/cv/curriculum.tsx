@@ -3,6 +3,7 @@ import * as React from "react"
 import Contact from "./contact"
 import Education from "./education"
 import Experience from "./experience"
+import { CurriculumProps, LeftProps, RightProps } from "./interface"
 import Skills from "./skills"
 import { StaticImage } from "gatsby-plugin-image"
 
