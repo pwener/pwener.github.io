@@ -17,7 +17,7 @@ const Footer = () => {
       </a>
       <a
         className="footer-icon"
-        href="https://www.linkedin.com/in/phelipe-wener-7a491a45/"
+        href="https://www.linkedin.com/in/pwener/"
       >
         <FaLinkedin />
       </a>
