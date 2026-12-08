@@ -6,6 +6,7 @@ module.exports = {
       summary: `Filosofando ou divagando sobre desenvolvimento de software.`,
     },
     description: `A starter blog demonstrating what Gatsby can do.`,
+    siteUrl: `https://pwener.github.io`,
   },
   plugins: [
     `gatsby-plugin-image`,
@@ -47,12 +48,6 @@ module.exports = {
     },
     `gatsby-transformer-sharp`,
     `gatsby-plugin-sharp`,
-    // {
-    //   resolve: `gatsby-plugin-google-analytics`,
-    //   options: {
-    //     trackingId: `ADD YOUR TRACKING ID HERE`,
-    //   },
-    // },
     {
       resolve: `gatsby-plugin-feed`,
       options: {
@@ -83,9 +78,7 @@ module.exports = {
             },
             query: `
               {
-                allMarkdownRemark(
-                  sort: { order: DESC, fields: [frontmatter___date] },
-                ) {
+                allMarkdownRemark(sort: { frontmatter: { date: DESC } }) {
                   nodes {
                     excerpt
                     html
@@ -101,6 +94,7 @@ module.exports = {
               }
             `,
             output: "/rss.xml",
+            title: "Blog do Wener",
           },
         ],
       },
