@@ -26,11 +26,11 @@ const AboutPage = () => {
           <div className="about-content">
             <p>Hello web traveler! My name is Phelipe Wener and I'm a software engineer.</p>
             <p>
-            Professionally, it all started back in 2008, when I was 15 years old. I spent hours designing the look of one blog or another. This experience, together with my fascination with the impact of the web and social networks, led me to take some technical courses like HTML/CSS and Java. It didn't take me long to realize there was so much to create: the world was going through a major digital transformation, and I was eager to be part of it. All of this was what first motivated me to study Software Engineering.
+            Professionally, it all started back in 2008, when I was 15 years old. I spent hours designing and writing blogs. This experience, together with my fascination with the impact of the web and social networks, led me to take some technical courses like HTML/CSS and Java. It didn't take me long to realize there was so much to create: the world was going through a major digital transformation, and I was eager to be part of it. All of this was the first motivation for me to study Software Engineering.
             </p>
             <p>
               At university, I became interested in several topics in Software
-              Engineering. Discovering ways to bring quality to software and to
+              Engineering: Quality, Architecture and Requirements specially. Discovering ways to bring quality to software and to
               the process of creating it. That's basically the key theme I intend to write about on this blog. Welcome!
             </p>
           </div>

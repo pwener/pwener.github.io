@@ -9,33 +9,56 @@
 
 Hello World,
 
-This is my gatsby's blog, created from this awesome [boilerplate](https://github.com/gatsbyjs/gatsby-starter-blog).
+This is my Gatsby blog, created from this awesome [boilerplate](https://github.com/gatsbyjs/gatsby-starter-blog).
 
-As the official template, this project is licensed under the 0BSD license. Feel free to copy something.
+Like the official template, this project is licensed under the 0BSD license. Feel free to copy something.
 
-## 🚀 Quick start
+## Run and deploy
 
-1.  **Start developing.**
+You need Node.js 18 or newer, and older than 26.
 
-    Navigate into your new site’s directory and start it up.
+### Run
 
-    ```shell
-    cd pwener.github.io/
-    gatsby develop
-    ```
+Install the dependencies and start the dev server:
 
-## 📜 Pratices and patterns
+```shell
+npm install
+npm start
+```
 
-I bring some concepts to make things so simple as possible for this project.
+Gatsby serves the site at http://localhost:8000.
 
-- Avoiding frameworks to work with css.
+To preview the production build on your machine:
+
+```shell
+npm run build
+npm run serve
+```
+
+### Deploy
+
+A push to the `dev` branch runs the GitHub Action. It installs dependencies, runs the tests, builds the site, and publishes the `public` folder to the `gh-pages` branch. The site is then available at https://pwener.github.io.
+
+To deploy from your machine:
+
+```shell
+npm run deploy
+```
+
+That command cleans the previous build, builds the site, and pushes `public` to `gh-pages`.
+
+## 📜 Practices and patterns
+
+I bring some concepts to make things as simple as possible for this project.
+
+- Avoiding frameworks to work with CSS.
 - Avoiding custom libs. It takes less than one day? So do it.
 
 You should note some technical patterns like:
 
 - Typescript when possible.
 - Functional components.
-- If component have some style code, made a folder with their css.
+- If a component has some style code, make a folder with its CSS.
 
 ## 🧐 What's inside?
 
@@ -55,7 +78,7 @@ A quick look at the top-level files and directories you'll see in a Gatsby proje
     ├── package.json
     └── README.md
 
-1.  **`/node_modules`**: This directory contains all of the modules of code that your project depends on (npm packages) are automatically installed.
+1.  **`/node_modules`**: This directory contains all of the modules of code that your project depends on (npm packages). They are automatically installed.
 
 2.  **`/src`**: This directory will contain all of the code related to what you will see on the front-end of your site (what you see in the browser) such as your site header or a page template. `src` is a convention for “source code”.
 
