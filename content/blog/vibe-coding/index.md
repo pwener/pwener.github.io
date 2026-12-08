@@ -1,5 +1,5 @@
 ---
-title: Software requirements, more important than ever
+title: Vibe coding
 date: "2026-12-07T07:00:00.448Z"
 ---
 
