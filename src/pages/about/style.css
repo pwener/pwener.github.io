@@ -1,6 +1,6 @@
-.about-header {
+.page-wrapper h2.about-header {
   text-align: center;
-  margin-bottom: var(--spacing-6);
+  margin-bottom: var(--spacing-12);
 }
 
 .about-content {

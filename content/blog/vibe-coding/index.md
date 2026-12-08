@@ -1,10 +1,16 @@
 ---
 title: Software requirements, more important than ever
-date: "2026-12-08T10:00:00.448Z"
+date: "2026-12-07T07:00:00.448Z"
 ---
 
-Development is not the hardest part of software development anymore. And as all of us have been observing, this doesn't exactly mean software production is as fast as AI is able to deliver development tasks. That's simply because we have other phases that AI can't speed up at the same level. One of them is the whole process of maintaining software requirements.
+I decided to give vibe coding a chance and dust off one of my abandoned personal projects, just to test a harness I’ve been learning...
+ 
+I was able to build a full frontend project with graphs, shortcut navigation, pagination, metrics, and different views, all in one week. In the past, I spent almost a month to get half of that done, with five times more bugs.
 
-Right now, companies that suffer from poor requirements are very exposed to the risk of agilizing development, since AI is very good at assuming things and creating amazing unexpected software. (Developers should more than ever review things cautiously because of that)
+Yes, it’s working, but I feel like I don't understand the code. It would be a nightmare if I put this in production and it suddenly stopped working (which is real life). Even when trying to create tests with BDD, and taking a real look before committing changes, it’s almost impossible to absorb so much in such a short time frame. And I'm not an active frontend dev, so the cognitive load was really heavy for me.
 
-Nowadays, good requirements mean good input for the models to create features as expected. Creating more never meant more effectiveness. With the new AI reality, we can easily fall into this trap.
+The biggest takeaway so far was learning how to set up rules properly. Because I'm rusty in frontend, I felt less able to guide the model than I did for the backend, and the result was a much more chaotic codebase. If you don't give clear directions to the agents, they're going to write amateur-level code(mainly in code style and maintainability).
+
+The skills helped me a lot, and I’m eager to share some of them soon.
+ 
+Well, the project will probably only stay in my homelab for now, but it was fun to explore nonetheless.
